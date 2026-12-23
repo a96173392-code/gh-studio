@@ -134,6 +134,19 @@
   .reel button[aria-current="true"] .len { color: var(--amber); }
   .works-note { margin: 22px 0 0; font-size: 13px; color: var(--credit); max-width: 46em; }
 
+  .demo-tag { display: inline-block; font-size: 13px; line-height: 1.6; color: var(--amber); border: 1px solid rgba(227,166,59,.45); padding: 1px 8px; }
+  .finder { padding-bottom: 60px; }
+  .finder .finder-hud { bottom: 60px; }
+  .finder-tag { position: absolute; left: 0; right: 0; bottom: 14px; text-align: center; }
+  .reel .demo-tag { margin-bottom: 8px; }
+  .screen-tag { margin: 8px 0 0; }
+  .clips { display: grid; grid-template-columns: repeat(2, minmax(0, 320px)); gap: 32px; }
+  .clip { margin: 0; }
+  .clip video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: var(--screen); }
+  .clip h3 { font-family: var(--serif); font-size: 21px; margin: 14px 0 8px; line-height: 1.4; }
+  .clip p { margin: 8px 0 0; font-size: 14px; color: var(--credit); }
+  @media (max-width: 760px) { .clips { grid-template-columns: minmax(0, 320px); justify-content: center; gap: 40px; } }
+
   /* 24 小時免費分鏡轉換區 */
   .pitch-box {
     border: 1px solid var(--amber);
@@ -302,6 +315,7 @@
     <a class="mark" href="#top">GH Studio<span>AI 電影級商業短影音</span></a>
     <nav class="nav" aria-label="主要">
       <a href="#works">作品</a>
+      <a href="#explainer">3D 解說</a>
       <a href="#storyboard">免費分鏡</a>
       <a href="#editing">遠端剪輯</a>
       <a href="#pricing">AI 短片報價</a>
@@ -345,6 +359,7 @@
             <button class="sound" id="heroSound" type="button" aria-pressed="false">開聲音</button>
           </div>
         </div>
+        <figcaption class="finder-tag"><span class="demo-tag">自製示範，非客戶委託・AI 製作</span></figcaption>
       </figure>
     </div>
   </section>
@@ -366,11 +381,39 @@
             <span id="screenTitle">台北巨型香水空降</span>
             <span class="tc" id="screenLen">0:17</span>
           </div>
+          <p class="screen-tag"><span class="demo-tag">自製示範，非客戶委託・AI 製作</span></p>
         </div>
 
         <ol class="reels" id="reels"></ol>
       </div>
-      <p class="works-note">本頁公開展示之 4 支作品皆為原創製作與真實實拍素材，無第三方角色版權爭議。商業案一律使用品牌自有、原創或已取得合法授權之素材，可安心用於社群與廣告投放。</p>
+      <p class="works-note">本頁作品皆為自製示範（非客戶委託），以 AI 工具製作，非實拍。商業案一律使用品牌自有、原創或已取得合法授權之素材，可安心用於社群與廣告投放。</p>
+    </div>
+  </section>
+
+  <section class="sec" id="explainer">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>3D 解說短片</h2>
+        <p>把日期、數字這類資訊做成直式 3D 動畫：固定角色主持、大字重點、AI 配音。以下兩支是自製示範，畫面資訊以片中標示的來源為準。</p>
+      </div>
+      <div class="clips">
+        <figure class="clip">
+          <video controls playsinline preload="none" poster="assets/yt3d_holiday_poster.jpg" src="assets/yt3d_holiday.mp4" aria-label="2027 連假：請 2 天休 11 天"></video>
+          <figcaption>
+            <h3>2027 連假：請 2 天休 11 天</h3>
+            <span class="demo-tag">自製示範，非客戶委託・AI 製作</span>
+            <p>用月曆逐步標出請假日與連休範圍。片長 21 秒，有配音與字幕。</p>
+          </figcaption>
+        </figure>
+        <figure class="clip">
+          <video controls playsinline preload="none" poster="assets/yt3d_wage_poster.jpg" src="assets/yt3d_wage.mp4" aria-label="元旦新制：最低時薪"></video>
+          <figcaption>
+            <h3>元旦新制：最低時薪</h3>
+            <span class="demo-tag">自製示範，非客戶委託・AI 製作</span>
+            <p>用硬幣與鈔票堆比較調整前後的數字。片長 19 秒，有配音與字幕。</p>
+          </figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
@@ -610,7 +653,7 @@
         </details>
         <details>
           <summary>可以用我本人或品牌真實畫面入鏡嗎？</summary>
-          <p>可以。本人入鏡可提供清晰照片或側拍素材，作品牆的「G01 單板無縫轉場」就是真人側拍結合零黑幕特效轉場的實作示範。</p>
+          <p>可以。本人入鏡可提供清晰照片或側拍素材，作品牆的「G01 單板無縫轉場」是零黑幕轉場的自製示範（畫面與人物為 AI 生成，非真人實拍）。</p>
         </details>
         <details>
           <summary>商用授權包含哪些用途？</summary>
@@ -646,7 +689,7 @@
 
 <footer>
   <div class="wrap">
-    <p>GH Studio｜AI 電影級 CGI 商業短影音。本頁公開展示之作品皆為原創製作與真實實拍示範片。</p>
+    <p>GH Studio｜AI 電影級 CGI 商業短影音。本頁公開展示之作品皆為自製示範（非客戶委託），以 AI 工具製作。</p>
     <p>商業委託一律採用品牌自有、原創或合法授權素材製作，並依各平台規範加註 AI 生成標示。</p>
   </div>
 </footer>
@@ -715,6 +758,16 @@
     heroSound.textContent = on ? "關聲音" : "開聲音";
   });
 
+  /* 同一時間只播一支有聲影片 */
+  document.addEventListener("play", e => {
+    if (e.target.muted) return;
+    $$("video").forEach(v => {
+      if (v === e.target || v.paused || v.muted) return;
+      if (v === hero) { hero.muted = true; heroSound.setAttribute("aria-pressed", "false"); heroSound.textContent = "開聲音"; }
+      else v.pause();
+    });
+  }, true);
+
   /* 作品牆 */
   const screenVid = $("#screenVideo"), list = $("#reels");
   WORKS.forEach((w, i) => {
@@ -726,6 +779,7 @@
         <span>
           <span class="reel-title">${w.title}</span>
           <span class="use">${w.use}</span>
+          <span class="demo-tag">自製示範，非客戶委託・AI 製作</span>
           <span class="meta"><span>適用場景<span class="v">${w.scene}</span></span><span>預估製作週期<span class="v">${w.cycle}</span></span></span>
         </span>
         <span class="len tc">${mmss(w.len)}</span>
