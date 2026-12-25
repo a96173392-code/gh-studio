@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420">
+<rect width="760" height="420" fill="#faf5ea"/>
+<g font-family="Microsoft JhengHei,sans-serif" fill="#29241e" font-size="30">
+<text x="42" y="68" font-size="34" font-weight="bold">團購收單｜先改哪一步？</text>
+<path stroke="#bba787" d="M42 98H718"/>
+<text x="42" y="155" fill="#855121">現在</text><text x="42" y="206">下載訂單 → 逐筆挑單 → 手算總額 → 核款</text>
+<rect x="25" y="251" width="710" height="140" fill="#f6dfb5"/>
+<text x="42" y="303" fill="#754416">建議做法</text><text x="42" y="357">下載訂單 → 一鍵列出總額與待查單 → 核款</text></g></svg>

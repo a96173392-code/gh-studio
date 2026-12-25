@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>GH Studio｜AI 電影級 CGI 商業短影音</title>
-<meta name="description" content="遠端短影音剪輯與 AI 商業短片製作。10 秒商品短片 NT$1,500、基本剪輯 60 秒內 NT$1,500 起、精修 30–60 秒 NT$3,000、AI 商業短片 NT$12,000 起。24 小時免費發想 1 版文字分鏡。">
+<meta name="description" content="遠端短影音剪輯與 AI 商業短片製作。10 秒商品短片 NT$1,500、基本剪輯 60 秒內 NT$1,500 起、精修 60 秒內 NT$3,000、AI 商業短片 NT$12,000 起。24 小時免費發想 1 版文字分鏡。">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 fill=%22%23000%22/%3E%3Cpath d=%22M4 11V4h7M21 4h7v7M28 21v7h-7M11 28H4v-7%22 stroke=%22%23e3a63b%22 stroke-width=%223%22 fill=%22none%22/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
@@ -306,6 +306,29 @@
     .rec::before { animation: none; }
     .toast { transition: none; }
   }
+  .offers {scroll-margin-top:90px;padding-block:32px}
+  .offers-grid {display:grid;gap:16px;margin-top:24px}
+  .offers article {display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:22px;border:1px solid #ffffff38;background:#ffffff05}
+  .offers strong {font:700 22px/1.4 var(--serif);color:var(--amber)}
+  .offers p {color:var(--silver);line-height:1.7}
+  .offers button {margin-top:auto}
+  .hero h1 {font-size:clamp(28px,4vw,54px);text-wrap:balance}
+  @media(min-width:720px){.offers-grid {grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:719px){
+    .hero {padding:28px 0 0}
+    .hero-in {gap:20px}
+    .hero-sub {font-size:16px;margin:16px 0}
+    .hero-cta {gap:8px}
+    .hero .finder {width:min(100%,280px);margin:auto}
+  }
+  #office article,#office article>div {min-width:0;max-width:100%}
+  #office .sample {display:grid;width:100%;aspect-ratio:1.65;background:#fff}
+  #office img {width:100%;height:100%;min-height:0;object-fit:contain;grid-area:1/1}
+  #office strong {font-size:clamp(17px,2vw,21px)}
+  #office .sample {grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr)}
+  #office video {width:min(100%,260px);aspect-ratio:9/16;align-self:center}
+  #office article:last-child {grid-column:1/-1}
+  @media(min-width:720px){#office article:last-child {display:grid;grid-template-columns:1fr 1fr;gap:26px} #office video {justify-self:center}}
 </style>
 </head>
 <body>
@@ -331,14 +354,12 @@
   <section class="hero">
     <div class="wrap hero-in">
       <div>
-        <h1 class="reveal">
-          <span class="l">遠端剪輯與 AI 短影音，</span>
-          <span class="l">48 小時看初剪、</span>
-          <span class="l">5 天內交付電影級短影音</span>
-        </h1>
-        <p class="hero-sub reveal d2">不用搭景、不用租棚、不用等天氣。把你的商品放進台北天際線、讓超現實主角替品牌吸睛，做成手機一滑就停下來的直式短片，可直接上 IG Reels、TikTok 與廣告投放。</p>
+        <h1 class="reveal">有想法，卻不知道找誰做、怎麼做？</h1>
+        <p class="hero-sub reveal d2">告訴我們你想推的商品，或每天最想省掉的一道手續。我們幫你拆成具體做法和報價。<br>換背景 NT$600／張，剪輯 NT$1,500 起，10 秒商品短片 NT$1,500，社群內容每月 NT$12,000。<br>傳素材、用途和希望交件日，就能詢價。</p>
         <div class="hero-cta reveal d3">
-          <a class="btn btn-amber" href="#pricing">看方案與報價</a>
+          <a class="btn btn-amber" href="#services">選服務與詢價</a>
+          <a class="btn" href="#office">幫公司省手工</a>
+          <a class="btn" href="#pricing">AI 商業片報價</a>
           <a class="btn" href="#storyboard">24 小時免費想 1 版分鏡</a>
         </div>
       </div>
@@ -351,7 +372,7 @@
         </div>
         <div class="finder-hud">
           <div class="hud-top">
-            <span class="rec">預覽中</span>
+            <span class="rec">自製示範</span>
             <span class="tc" id="heroTc">00:00:00:00</span>
           </div>
           <div class="hud-bottom">
@@ -364,10 +385,50 @@
     </div>
   </section>
 
+  <section class="wrap offers" id="services"><h2>服務與報價</h2><p>下單且資料備齊後起算。選方案可複製詢價單，填好後私訊我們。</p><div class="offers-grid">
+      <article><h3>短影音剪輯</h3><strong>NT$1,500 起／支</strong><p>提供 10 分鐘內素材，交 1 支 60 秒內直式 MP4，含繁中字幕與音量調整。</p><p>基本版 3 個工作天交初稿。精修每支 NT$3,000，含調色與動態字卡，5 個工作天交初稿。</p><button class="btn btn-small" type="button" data-plan="短影音剪輯（NT$1,500 起／支）">複製短影音剪輯詢價單</button></article>
+      <article><h3>10 秒商品短片</h3><strong>NT$1,500／支</strong><p>提供同款商品照 1～3 張，交 1 支無聲直式 MP4，展示全貌、細節與品名。</p><p>3 個工作天交初稿。</p><button class="btn btn-small" type="button" data-plan="10 秒商品短片（NT$1,500／支）">複製10 秒商品短片詢價單</button></article>
+      <article><h3>商品照換背景</h3><strong>NT$600／張</strong><p>提供一件商品的清晰原圖，含去背、修邊、合成一個簡單場景與自然陰影。交 1 張 JPG 或 PNG。</p><p>2 個工作天交初稿。</p><button class="btn btn-small" type="button" data-plan="商品照換背景（NT$600／張）">複製商品照換背景詢價單</button></article>
+      <article><h3>社群內容月包</h3><strong>NT$12,000／月</strong><p>一個品牌、一個平台。每月交發布日曆、8 篇圖文與 4 支含繁中字幕的直式短片（每支 30 秒內）。不含代發。</p><p>3 個工作天內給日曆，第 5 個工作天交首批，之後每週交 2 篇圖文和 1 支短片。</p><button class="btn btn-small" type="button" data-plan="社群內容月包（NT$12,000／月）">複製社群內容月包詢價單</button></article>
+    </div></section>
+
+  <section class="wrap offers" id="office">
+    <h2>幫公司省手工</h2>
+    <p>從每天重做的那一步開始。以下都是工作室自製示範，資料與品名皆為虛構。點圖可放大查看。</p>
+    <div class="offers-grid">
+      <article>
+        <a class="sample" href="assets/daily.webp"><img src="assets/daily.webp" alt="放大查看收店日報示範"></a>
+        <h3>收店日報</h3><strong>NT$2,500／4,500／7,500</strong>
+        <p>網店老闆、團購主收店時，匯入訂單就能分開看已付、待付和取消單，省去逐筆挑單加總。</p><p>基本版讀一種格式。進階版加通路比較和重複單號提示。完整版可合併兩種格式，看七天走勢與缺欄提醒。</p><button class="btn btn-small" type="button" data-office="收店日報">問問我的能不能做</button>
+      </article>
+      <article>
+        <a class="sample" href="assets/quote.webp"><img src="assets/quote.webp" alt="放大查看自動帶價報價單示範"></a>
+        <h3>自動帶價報價單</h3><strong>依資料格式報價</strong>
+        <p>印刷店接到詢價時，選品項、填數量就能帶出單價，省去翻價目表和手算折扣、稅額。</p><p>價格改了，更新 Excel 價目表，下次報價就能用新價格。</p><button class="btn btn-small" type="button" data-office="自動帶價報價單">問問我的能不能做</button>
+      </article>
+      <article>
+        <a class="sample" href="assets/merge.webp"><img src="assets/merge.webp" alt="放大查看供應商清單合併示範"></a>
+        <h3>供應商清單合併</h3><strong>依資料格式報價</strong>
+        <p>採購收到多份清單時，省去逐列複製貼上、比對商品編號的工夫。</p><p>同編號同價只留一筆。價格不同就列入待查表，保留來源，讓你決定採用哪筆。</p><button class="btn btn-small" type="button" data-office="供應商清單合併">問問我的能不能做</button> <a class="btn btn-small" href="assets/summary.html">看完整核對表</a>
+      </article>
+      <article>
+        <a class="sample" href="assets/flow.svg"><img src="assets/flow.svg" alt="放大查看流程健檢示範"></a>
+        <h3>流程健檢</h3><strong>NT$900／1,600／2,300</strong>
+        <p>適合想減少雜事、還拿不定主意先改哪一件的老闆。文字回答五題，省去開會和自己畫流程圖。</p><p>依序可看一、二或三件工作。交一頁比較圖，標出建議先改的步驟和實作報價。實作另計，只需欄名和三行假資料。</p><button class="btn btn-small" type="button" data-office="流程健檢">問問我的能不能做</button>
+      </article>
+      <article>
+        <div><a class="sample" href="assets/amber.webp"><img src="assets/amber.webp" alt="琥珀滴瓶原照與直式短片畫面對照"></a>
+        <h3>一張商品照，做成 10 秒短片</h3><strong>NT$1,500／支</strong>
+        <p>適合有商品照、沒空重拍的店主。用同一張照片帶近瓶蓋紋路和玻璃反光，最後放上品名，省去另拍特寫和剪片的工夫。</p></div>
+        <video controls playsinline preload="metadata" src="assets/amber-demo.mp4" aria-label="琥珀滴瓶 10 秒無聲示範"></video>
+      </article>
+    </div>
+  </section>
+
   <section class="sec" id="works">
     <div class="wrap">
       <div class="sec-head">
-        <h2>四支實際作品</h2>
+        <h2>短影音自製示範</h2>
         <p>點片名即可有聲播放。每支都是 9:16 直式成片，標出適合的品牌情境與預估製作週期。</p>
       </div>
 
@@ -402,7 +463,7 @@
           <figcaption>
             <h3>2027 連假：請 2 天休 11 天</h3>
             <span class="demo-tag">自製示範，非客戶委託・AI 製作</span>
-            <p>用月曆逐步標出請假日與連休範圍。片長 21 秒，有配音與字幕。</p>
+            <p>問題｜請哪兩天假能連休？<br>做法｜用月曆逐步標出請假日與連休範圍。<br>成品｜21 秒直式動畫，含配音與字幕。</p>
           </figcaption>
         </figure>
         <figure class="clip">
@@ -410,7 +471,7 @@
           <figcaption>
             <h3>元旦新制：最低時薪</h3>
             <span class="demo-tag">自製示範，非客戶委託・AI 製作</span>
-            <p>用硬幣與鈔票堆比較調整前後的數字。片長 19 秒，有配音與字幕。</p>
+            <p>問題｜怎麼一眼看懂時薪差額？<br>做法｜用硬幣與鈔票堆比較調整前後的數字。<br>成品｜19 秒直式動畫，含配音與字幕。</p>
           </figcaption>
         </figure>
       </div>
@@ -468,7 +529,7 @@
         </article>
         <article class="edit-card featured">
           <span class="tag">主力推薦</span>
-          <h3>精修剪輯（30–60 秒）</h3>
+          <h3>精修剪輯（60 秒內）</h3>
           <div class="price">NT$3,000<small>／支</small></div>
           <ul>
             <li>強化開頭 3 秒結構、節奏卡點與字卡視覺</li>
@@ -476,7 +537,7 @@
             <li>含 <strong>1 次</strong>細節微調</li>
             <li>商用素材授權依雙方開工前確認</li>
           </ul>
-          <button class="btn btn-amber btn-small" type="button" data-plan="精修剪輯 30–60 秒（NT$3,000／支）">用這個方案詢價</button>
+          <button class="btn btn-amber btn-small" type="button" data-plan="精修剪輯 60 秒內（NT$3,000／支）">用這個方案詢價</button>
         </article>
         <article class="edit-card">
           <span class="tag">教學／診斷</span>
@@ -508,8 +569,8 @@
           <h3>10 秒商品短片（AI 輔助）</h3>
           <div class="price">NT$1,500<small>／支</small></div>
           <ul>
-            <li>您傳 3 張以上清楚的商品照與尺寸，免寄樣品</li>
-            <li>直式 9:16，含一句賣點字卡；商品外觀照原圖製作</li>
+            <li>提供同款商品照 1～3 張，免寄樣品</li>
+            <li>無聲直式 9:16，含一句賣點字卡；商品外觀照原圖製作</li>
             <li>含 <strong>1 次</strong>細節修改（不推翻重做）</li>
             <li>單一商品、單一場景；多場景或人物演出請看下方方案</li>
             <li>此價格不另計早鳥折扣</li>
@@ -603,13 +664,13 @@
   <section class="sec" id="process">
     <div class="wrap">
       <div class="sec-head">
-        <h2>合作流程</h2>
+        <h2>AI 商業短片合作流程</h2>
         <p>從傳訊息到拿到成片，四個步驟。</p>
       </div>
       <ol class="steps">
         <li><h3>傳需求</h3><p>用詢單模板告訴我們品牌、商品、想要的畫面和預計上線日期。</p></li>
         <li><h3>確認分鏡與報價</h3><p>我們提出分鏡和正式報價，雙方確認內容與交期後開工。</p></li>
-        <li><h3>製作與初剪</h3><p>訂金確認後 48 小時內交初剪，你看片回饋微調，輕量方案 5 個工作天內完稿。</p></li>
+        <li><h3>製作與初剪</h3><p>輕量測試片於訂金確認與分鏡定案後 48 小時內交初剪，你看片回饋微調，輕量方案 5 個工作天內完稿。</p></li>
         <li><h3>交付成片</h3><p>交付可直接上架的影片檔，附商用授權範圍說明。</p></li>
       </ol>
     </div>
@@ -682,8 +743,8 @@
   <section class="sec contact" id="contact">
     <div class="wrap contact-in">
       <div>
-        <h2>先拍一支，<br>看看效果。</h2>
-        <p class="contact-lead">複製下方模板、填好後傳給我們，我們會回覆分鏡方向與正式報價。</p>
+        <h2>想做哪一項？</h2>
+        <p class="contact-lead">複製下方模板、填好後傳給我們，我們會回覆製作方式與正式報價。</p>
         <div class="links" id="links">
           <a class="btn btn-amber" data-link="ig" target="_blank" rel="noopener">Instagram 私訊 @g_wainniery</a>
           <a class="btn" data-link="line" target="_blank" rel="noopener">LINE 官方帳號</a>
@@ -726,16 +787,16 @@
 
   const WORKS = [
     { id: "perfume",       title: "台北巨型香水空降",  src: "assets/perfume_taipei.mp4", poster: "assets/perfume_taipei_poster.jpg",
-      use: "巨型商品空降城市地標，零棚拍直接視覺破圈，適合美妝、香氛、精華液與精品禮盒新品上市。",
+      use: "問題｜新品香水怎麼凸顯瓶身？<br>做法｜放大瓶身，讓它從台北天際線降落。",
       scene: "美妝香氛、精品禮盒空降", cycle: "48h 初剪／5 個工作天", len: 17.7 },
     { id: "samoyed_dj",    title: "薩摩耶夜店打碟",    src: "assets/samoyed_dj.mp4",     poster: "assets/samoyed_dj_poster.jpg",
-      use: "毛孩化身電音主舞台 DJ（Tomorrowland 視角），強烈節奏與反差感，適合寵物品牌、精釀酒飲與節慶活動。",
+      use: "問題｜寵物活動怎麼帶出派對氣氛？<br>做法｜讓薩摩耶站上 DJ 台跟著節奏打碟。",
       scene: "寵物品牌、精釀酒飲、節慶話題", cycle: "48h 初剪／5 個工作天", len: 6.6 },
     { id: "samoyed_ball",  title: "薩摩耶特務追球",    src: "assets/samoyed_ball.mp4",   poster: "assets/samoyed_ball_poster.jpg",
-      use: "高動態寫實毛流與特務動作運鏡，放大活力與機能質感，適合寵物鮮食、保健品、居家與運動機能品。",
+      use: "問題｜怎麼拍出毛孩的爆發力？<br>做法｜用特務片的跟拍鏡頭追著狗狗搶球。",
       scene: "寵物鮮食、機能保健、運動品牌", cycle: "48h 初剪／5 個工作天", len: 10.4 },
     { id: "g01_snowboard", title: "G01 單板無縫轉場",  src: "assets/g01_snowboard.mp4",  poster: "assets/g01_snowboard_poster.jpg",
-      use: "側拍甩紙零黑幕無縫接雪地急煞噴雪，高節奏一鏡轉換，適合創辦人／KOL 個人 IP、服飾與生活風格品牌。",
+      use: "問題｜室內和雪場怎麼自然接在一起？<br>做法｜用甩紙的動作接上單板急煞噴雪。",
       scene: "個人 IP、運動服飾、生活風格", cycle: "48h 初剪／5 個工作天", len: 9.5 }
   ];
 
@@ -793,8 +854,9 @@
       <button type="button" data-i="${i}" aria-current="${i === 0}">
         <img src="${w.poster}" alt="" loading="lazy" width="76" height="135">
         <span>
-          <span class="reel-title">${w.title}</span>
+
           <span class="use">${w.use}</span>
+          <span class="reel-title">成品｜${w.title}</span>
           <span class="demo-tag">自製示範，非客戶委託・AI 製作</span>
           <span class="meta"><span>適用場景<span class="v">${w.scene}</span></span><span>預估製作週期<span class="v">${w.cycle}</span></span></span>
         </span>
@@ -842,8 +904,8 @@
     return [
       "【GH Studio 詢價】",
       "品牌／商品：",
-      `想要的方案：${plan || "10 秒商品短片 NT$1,500／基本剪輯 NT$1,500／精修剪輯 NT$3,000／代客看片 NT$4,800／AI 輕量測試片 NT$12,000（擇一）"}`,
-      "影片用途：IG Reels／TikTok／廣告投放／其他：",
+      `想要的方案：${plan || "10 秒商品短片 NT$1,500／基本剪輯 NT$1,500 起／商品照換背景 NT$600／社群內容月包 NT$12,000／精修剪輯 NT$3,000／代客看片 NT$4,800／AI 輕量測試片 NT$12,000（擇一）"}`,
+      "使用平台與用途：",
       "希望上線日期：",
       "想要的畫面或參考影片連結：",
       "可提供的素材：商品實拍／Logo／本人照片／其他：",
@@ -875,6 +937,14 @@
   $$("[data-copy-template]").forEach(b => b.addEventListener("click", async () => {
     const ok = await copyText(template());
     toast(ok ? "已複製詢單模板，貼到 IG 或 LINE 傳給我們即可" : "無法自動複製，請長按下方模板文字手動複製");
+  }));
+  const officeTemplate = n => `【GH Studio 省手工詢問】\n想問的項目：${n}\n我每天／每週在重做的事：\n現在怎麼做（紙本、LINE、Excel…）：\n大概多久做一次、一次幾筆：\n希望最後看到什麼：\n欄位名稱（先不用給真實客戶資料）：`;
+  $$("[data-office]").forEach(b => b.addEventListener("click", async () => {
+    const t = officeTemplate(b.dataset.office);
+    $("#tplText").textContent = t;
+    const ok = await copyText(t);
+    toast(ok ? "已複製問題表，填好用 IG 或 Email 傳給我們即可" : "無法自動複製，請到下方模板手動複製");
+    $("#contact").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   }));
   $$("[data-plan]").forEach(b => b.addEventListener("click", async () => {
     const plan = b.dataset.plan;
